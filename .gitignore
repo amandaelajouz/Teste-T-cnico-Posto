@@ -1,0 +1,19 @@
+# Lixo do Delphi
+__history/
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.dcp
+*.rsm
+*.tds
+*.local
+*.identcache
+*.tvsconfig
+*.stat
+*.dsk
+
+# Arquivos de backup
+*.~*
+*.bak
