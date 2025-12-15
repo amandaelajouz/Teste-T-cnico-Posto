@@ -42,5 +42,10 @@ O sistema foi projetado para suportabilidade de testes:
 3.  Abra o arquivo `Projeto.dproj` no Delphi.
 4.  Compile e execute (F9).
 
+## Usuários pré-cadastrados 
+1. usuário : admin 
+   senha : 123
+   usuário : amanda
+   senha: 123
 ---
 Desenvolvido por **Amanda El Ajouz de Oliveira**
